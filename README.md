@@ -41,3 +41,8 @@ StreamX/
 │   └── posters/
 │
 └── README.md
+
+
+👨‍💻 Author
+
+Developed by Tarun 🚀
